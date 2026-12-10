@@ -3,7 +3,7 @@
 I build AI products and games. I'm from Singapore, studying at Carnegie Mellon (class of 2030). I post about startups, tech, and AI on [Instagram](https://www.instagram.com/aantoinelee/).
 
 - **[Examon AI](https://examon.ai)** · the world's largest question bank for exam prep
-- **[Neuroflix](https://www.neuroflix.sg)** · marketing agents for businesses
+- **[Neuroflix](#)** · marketing agents for businesses
 - **[Archesis](https://store.steampowered.com/app/2369930/Archesis/)** · a 2D metroidvania where time only moves when you move
 
 <p align="center">
